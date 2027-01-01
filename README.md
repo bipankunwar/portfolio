@@ -1,6 +1,6 @@
 # Personal portfolio (Next.js)
 
-A responsive portfolio built with the Next.js App Router, React, Tailwind CSS, Framer Motion, and Lucide React. Personal details and portfolio content live in one editable file: `src/data/portfolio.js`.
+A responsive portfolio built with the Next.js App Router, React, custom CSS, Framer Motion, and Lucide React. Personal details and portfolio content live in one editable file: `src/data/portfolio.js`.
 
 ## Install and run locally
 
@@ -26,26 +26,23 @@ app/
   layout.jsx           # root layout and SEO metadata
   page.jsx             # portfolio sections and interactions
 public/
-  images/profile.jpg   # add your profile image here
-  cv.pdf               # add your CV here
+  images/bipan-kunwar.jpeg   # current profile image
 src/
   data/portfolio.js    # personal details, skills, education, projects
 package.json
-postcss.config.js
-tailwind.config.js
 ```
 
 ## Personalize the site
 
 1. Edit `profile` in `src/data/portfolio.js`: name, contact details, social URLs, introduction, and career goal.
-2. Replace the photo placeholder by creating `public/images/` and placing a compressed portrait at `public/images/profile.jpg`. The configured path is in `profile.photo`. For best results use a well-lit square or portrait image; keep it reasonably small (WebP or optimized JPEG).
-3. Add your CV as `public/cv.pdf`. The Resume links already download that path. Replace it whenever you update your CV.
+2. Replace the portrait at `public/images/bipan-kunwar.jpeg` (or update `profile.photo` in `src/data/portfolio.js`). For best results use a well-lit square or portrait image; keep it reasonably small (WebP or optimized JPEG).
+3. To show the Resume button, add your CV as `public/cv.pdf` and set `profile.cv` to `'/cv.pdf'` in `src/data/portfolio.js`.
 4. Edit education, subjects, skill groups, project descriptions, and achievements in `src/data/portfolio.js`. Skill levels are intentionally not claimed; update the skill labels in the data and corresponding display in `app/page.jsx` when you can confidently describe your proficiency.
 5. Project cards are explicitly marked as planned academic work. Change their status and links only after confirming the work is completed or published.
 
 ## Contact form
 
-The form validates required fields and email format, but it does not send or store messages. Before publishing, connect a service such as Formspree, Resend through a Next.js route, or your own backend. Add server-side validation and spam protection when using a public endpoint. Update the notice in `app/page.jsx` to match the connected service's real behavior.
+The form validates required fields and email format, then opens the visitor's default email app with a prepared message. They must send it from that app. To receive messages without relying on a visitor's email app, connect a service such as Formspree, Resend through a Next.js route, or your own backend, and add server-side validation and spam protection for a public endpoint.
 
 ## Deploy
 

@@ -6,7 +6,7 @@ export const profile = {
   bio: 'I’m an Information Technology student who enjoys turning curiosity into practical knowledge. From writing my first lines of code to learning how systems work behind the scenes, I’m motivated by the process of making useful things and improving with every iteration.',
   goal: 'To build a successful career in information technology and software development.',
   photo: '/images/bipan-kunwar.jpeg',
-  cv: '/cv.pdf', // Add your CV as public/cv.pdf
+  cv: null, // Set this to '/cv.pdf' after adding public/cv.pdf
 }
 
 export const education = {
